@@ -1,0 +1,5 @@
+{
+  "name": "ReactTube",
+  "description": "A fully functional YouTube clone with search, trending feed, video playback, and channel details using YouTube Data API v3.",
+  "requestFramePermissions": []
+}
